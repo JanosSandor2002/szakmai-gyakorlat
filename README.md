@@ -1,3 +1,5 @@
+🇬🇧 English | [🇭🇺 Magyar](README.hu.md)
+
 # Internship Project – Game Development
 
 ## Overview  
